@@ -24,10 +24,16 @@ class NavigationBar(QWidget):
         self.url_bar = QLineEdit()
         self.url_bar.setPlaceholderText("Enter URL...")
 
+        # 2b. Network inspector toggle button
+        self.inspector_button = QPushButton("Network")
+        self.inspector_button.setObjectName("InspectorToggleButton")
+        self.inspector_button.setCheckable(True)
+
         # 3. Set tooltips
         self.back_button.setToolTip("Back")
         self.forward_button.setToolTip("Forward")
         self.refresh_button.setToolTip("Refresh")
+        self.inspector_button.setToolTip("Toggle Network & Connection Inspector (F12 / Ctrl+Shift+I)")
 
         self.setMinimumHeight(48)
 
@@ -38,6 +44,7 @@ class NavigationBar(QWidget):
         layout.addWidget(self.forward_button)
         layout.addWidget(self.refresh_button)
         layout.addWidget(self.url_bar)
+        layout.addWidget(self.inspector_button)
 
         self.setLayout(layout)
 
