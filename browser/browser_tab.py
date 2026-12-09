@@ -8,4 +8,4 @@ class BrowserTab(QWebEngineView):
         super().__init__(parent)
 
         # Page d'accueil
-        self.setUrl(QUrl("https://www.google.com"))
+        self.setUrl(QUrl("https://www.google.com"))je
